@@ -1,0 +1,33 @@
+# QuantAlpha 智能选股系统 - Python 依赖
+
+# Web 框架
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# 数据获取
+akshare==1.12.0          # A股数据 (开源免费)
+yfinance==0.2.36         # 港股/美股数据 (Yahoo Finance)
+
+# 数据处理
+pandas==2.1.4
+numpy==1.26.3
+
+# AI 分析
+google-generativeai==0.3.2   # Gemini API
+
+# 异步支持
+httpx==0.26.0
+aiohttp==3.9.1
+
+# 开发工具
+python-dotenv==1.0.0
+python-multipart==0.0.6
+
+# 可选: 数据缓存
+# redis==5.0.1
+
+# 可选: 数据库
+# sqlalchemy==2.0.25
+# asyncpg==0.29.0
